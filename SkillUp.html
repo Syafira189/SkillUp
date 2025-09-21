@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkillUp - Dashboard</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <aside class="left-sidebar">
+            <div class="logo">
+                <img src="logo.png" alt="">
+            </div>
+            <nav class="sidebar-nav">
+                <ul>
+                    <li class="active"><a href="#"><i class="fas fa-home"></i> Dashboard</a></li>
+                    <li><a href="#"><i class="fas fa-book"></i> My Courses</a></li>
+                    <li><a href="#"><i class="fas fa-compass"></i> Explore Courses</a></li>
+                    <li><a href="#"><i class="fas fa-certificate"></i> Certificate</a></li>
+                </ul>
+            </nav>
+            <div class="sidebar-bottom">
+                <a href="#"><i class="fas fa-cog"></i> Settings</a>
+                <a href="#"><i class="fas fa-question-circle"></i> Help Center</a>
+                <div class="user-profile">
+                    <img src="profil1.jpg" alt="User Avatar" class="user-avatar">
+                    <div class="user-info">
+                        <span class="username">Firanauzi</span>
+                        <a href="#" class="logout-link">Logout</a>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header class="header">
+                <div class="search-bar">
+                    <input type="text" placeholder="Search...">
+                    <button><i class="fas fa-search"></i></button>
+                </div>
+                <div class="auth-buttons">
+                    <button class="btn login-btn">Login</button>
+                    <button class="btn register-btn">Register</button>
+                </div>
+            </header>
+
+            <section class="content-area">
+                <div class="main-dashboard-section">
+                    <div class="learning-banner">
+                        <div class="banner-content">
+                            <h2>Ready to Learn Something Today?</h2>
+                        </div>
+                        <div class="banner-buttons">
+                            <button class="btn-secondary">Continue Last Course</button>
+                            <button class="btn-primary">New Course</button>
+                        </div>
+                    </div>
+
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-icon-wrapper">
+                                <i class="fas fa-book-reader"></i> 
+                            </div>
+                            <span class="stat-label">Courses Completed</span>
+                            <h3 class="stat-number">1</h3>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon-wrapper">
+                                <i class="fas fa-trophy"></i>
+                            </div>
+                            <span class="stat-label">Certificates Earned</span>
+                            <h3 class="stat-number">3</h3>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon-wrapper">
+                                <i class="fas fa-fire-alt"></i>
+                            </div>
+                            <span class="stat-label">Streak (Days)</span>
+                            <h3 class="stat-number">15</h3>
+                        </div>
+                    </div>
+
+                    <div class="continue-learning">
+                        <h4>Continue Learning</h4>
+                        <div class="course-card-lg">
+                            <img src="course1.jpg" alt="Course Image" class="course-image-lg">
+                            <div class="course-info">
+                                <span class="tag tag-beginner">Beginner</span>
+                                <h5>Mastering Java Script Basic</h5>
+                                <p>Next Module: Functions & Modules</p>
+                                <div class="progress-bar-container">
+                                    <div class="progress-bar" style="width: 60%;"></div>
+                                </div>
+                                <span class="progress-text">60% Complete</span>
+                            </div>
+                            <button class="resume-btn btn-primary">Resume Course</button>
+                        </div>
+                    </div>
+                    
+                    <div class="explore-courses">
+                        <div class="section-header"> 
+                            <h4>Explore Courses</h4>
+                            <a href="#" class="see-all-link">See All</a>
+                        </div>
+                        <div class="course-grid">
+                            <div class="course-card-sm">
+                                <img src="course2.jpg" alt="Course Image" class="course-image-sm">
+                                <div class="course-details">
+                                    <span class="tag tag-beginner">Beginner</span>
+                                    <h5>Python For Beginners</h5>
+                                    <div class="instructor-info">
+                                        <img src="profil2.jpg" alt="" class="instructor-avatar">
+                                        <p class="instructor">Daniel Caesar</p>
+                                    </div>
+                                    <div class="course-stats">
+                                        <div class="stat-item">
+                                            <i class="fas fa-user-friends"></i>
+                                            <span>24k</span>
+                                        </div>
+                                        <div class="stat-item">
+                                            <i class="fas fa-star"></i>
+                                            <span>4.8</span>
+                                        </div>
+                                    </div>
+                                    <button class="btn-start">Start Course</button>
+                                </div>
+                            </div>
+                            <div class="course-card-sm">
+                                <img src="course3.jpg" alt="Course Image" class="course-image-sm">
+                                <div class="course-details">
+                                    <span class="tag tag-intermediate">Intermediate</span>
+                                    <h5>Mastering UI/UX</h5>
+                                    <div class="instructor-info">
+                                        <img src="profil2.jpg" alt="Instructor Avatar" class="instructor-avatar">
+                                        <p class="instructor">Daniel Caesar</p>
+                                    </div>
+                                    <div class="course-stats">
+                                        <div class="stat-item">
+                                            <i class="fas fa-user-friends"></i>
+                                            <span>18k</span>
+                                        </div>
+                                        <div class="stat-item">
+                                            <i class="fas fa-star"></i>
+                                            <span>4.7</span>
+                                        </div>
+                                    </div>
+                                    <button class="btn-start">Start Course</button>
+                                </div>
+                            </div>
+                            <div class="course-card-sm">
+                                <img src="course4.jpg" alt="" class="course-image-sm">
+                                <div class="course-details">
+                                    <span class="tag tag-advanced">Advanced</span>
+                                    <h5>Learn Data Analyst</h5>
+                                    <div class="instructor-info">
+                                        <img src="profil2.jpg" alt="Instructor Avatar" class="instructor-avatar">
+                                        <p class="instructor">Daniel Caesar</p>
+                                    </div>
+                                    <div class="course-stats">
+                                        <div class="stat-item">
+                                            <i class="fas fa-user-friends"></i>
+                                            <span>12k</span>
+                                        </div>
+                                        <div class="stat-item">
+                                            <i class="fas fa-star"></i>
+                                            <span>4.9</span>
+                                        </div>
+                                    </div>
+                                    <button class="btn-start">Start Course</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="my-course-table">
+                        <div class="section-header"> 
+                            <h4>My Course</h4>
+                            <a href="#" class="see-all-link">See All</a>
+                        </div>
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Course Name</th>
+                                    <th>Lessons</th>
+                                    <th>Status</th>
+                                    <th>Level</th>
+                                    <th>Category</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>
+                                        <div class="course-table-item">
+                                            <img src="javascript.jpg" alt="Course Thumbnail" class="table-image">
+                                            <span>Mastering Java Script Basic</span>
+                                        </div>
+                                    </td>
+                                    <td>30/45</td>
+                                    <td><span class="status-badge ongoing">Ongoing</span></td>
+                                    <td>Intermediate</td>
+                                    <td>Coding</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <div class="course-table-item">
+                                            <img src="publicspeaking.jpg" alt="Course Thumbnail" class="table-image">
+                                            <span>Be An Expert Public Speaker</span>
+                                        </div>
+                                    </td>
+                                    <td>30/37</td>
+                                    <td><span class="status-badge ongoing">Ongoing</span></td>
+                                    <td>Advanced</td>
+                                    <td>Personal</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <div class="course-table-item">
+                                            <img src="startup.jpg" alt="Course Thumbnail" class="table-image">
+                                            <span>Startup Fundamental</span>
+                                        </div>
+                                    </td>
+                                    <td>25/25</td>
+                                    <td><span class="status-badge complete">Complete</span></td>
+                                    <td>Beginner</td>
+                                    <td>Business</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <aside class="right-sidebar">
+                    <div class="right-card fire-card blue-bg">
+                        <div class="card-content-wrapper">
+                            <h5>You're on fire, Fira! 🔥</h5>
+                            <p>You have a 15-day streak. Keep the momentum going!</p>
+                            <button class="btn-start-learning">Start Learning</button>
+                        </div>
+                    </div>
+
+                    <div class="right-card calendar-card">
+                        <div class="calendar-header">
+                            <i class="fas fa-chevron-left"></i>
+                            <span>February 2025</span>
+                            <i class="fas fa-chevron-right"></i>
+                        </div>
+                        <div class="calendar-days">
+                            <span>Sun</span>
+                            <span>Mon</span>
+                            <span>Tue</span>
+                            <span>Wed</span>
+                            <span>Thu</span>
+                            <span>Fri</span>
+                            <span>Sat</span>
+                            <span class="day">23</span>
+                            <span class="day">24</span>
+                            <span class="day active">25</span>
+                            <span class="day">26</span>
+                            <span class="day">27</span>
+                            <span class="day">28</span>
+                            <span class="day">29</span>
+                        </div>
+                    </div>
+
+                    <div class="right-card my-certificate">
+                        <h4>My Certificate</h4>
+                        <div class="certificate-item">
+                            <img src="sertif.jpg" alt="Certificate Thumbnail" class="cert-image">
+                            <div class="cert-info">
+                                <h6>Startup Fundamental</h6>
+                                <p>Claimed on 02/25/25</p>
+                            </div>
+                        </div>
+                        <div class="certificate-item">
+                            <img src="sertif.jpg" alt="Certificate Thumbnail" class="cert-image">
+                            <div class="cert-info">
+                                <h6>Learn Python</h6>
+                                <p>Claimed on 02/25/25</p>
+                            </div>
+                        </div>
+                        <div class="certificate-item">
+                            <img src="sertif.jpg" alt="Certificate Thumbnail" class="cert-image">
+                            <div class="cert-info">
+                                <h6>Basic Writing Structure</h6>
+                                <p>Claimed on 02/25/25</p>
+                            </div>
+                        </div>
+                    </div>
+                </aside>
+            </section>
+        </main>
+    </div>
+
+    <footer class="footer">
+        <img src="logo_footer.png" alt="" class="footer-logo">
+        <p class="copyright-text">Copyright 2025@SkillUp</p>
+        <div class="social-links">
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+    </footer>
+    <script src="./javascript.js"></script>
+</body>
+</html>
